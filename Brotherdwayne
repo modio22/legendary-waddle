@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Brother Dwayne Request 💵</title>
+
+<style>
+body {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 120px;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 3em;
+    color: white;
+}
+
+p {
+    font-size: 1.5em;
+    color: white;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 15px;
+    position: relative;
+}
+
+#yesBtn {
+    background-color: #28a745;
+    color: white;
+}
+
+#noBtn {
+    background-color: white;
+    color: #28a745;
+    position: absolute;
+}
+
+#result {
+    margin-top: 40px;
+    font-size: 2em;
+    color: white;
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Brother Dwayne 🙏</h1>
+<p>I have an extremely important financial question...</p>
+<p>Can I please borrow $10? I promise I’ll remember this forever 😄</p>
+
+<button id="yesBtn">Yes 💵</button>
+<button id="noBtn">No 😅</button>
+
+<div id="result">I knew you were the best dad ever! Thank you! 💙</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getаी
+const result = document.getElementById("result");
+
+noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 120);
+    const y = Math.random() * (window.innerHeight - 120);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+
+yesBtn.addEventListener("click", () => {
+    result.style.display = "block";
+});
+</script>
+
+</body>
+</html>
